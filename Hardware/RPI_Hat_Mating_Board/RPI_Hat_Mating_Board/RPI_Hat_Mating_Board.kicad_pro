@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -839,7 +839,7 @@
         "uuid": "fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
       }
     ],
-    "used_designators": "#PWR137-138",
+    "used_designators": "R5,R13,J9,J12,C22,#PWR141-154,U17-18,U23-25",
     "variants": []
   },
   "sheets": [
