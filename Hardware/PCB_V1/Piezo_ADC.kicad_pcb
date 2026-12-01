@@ -4875,7 +4875,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f19c24d4-c8f0-4f11-9d82-3cf064df5a94")
@@ -4886,7 +4886,7 @@
 			)
 		)
 		(property "Description" "Connector, RJ45, shielded, 8p8c, right angle, no magnetics, Assmann A-2004-2-4-LPS-N-R"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "814226ed-f4ed-4258-8f60-7d27179d5c9a")
@@ -5366,22 +5366,15 @@
 			(uuid "7ee7f82e-0561-4e52-affc-e7f5128fd32e")
 		)
 		(embedded_fonts no)
-		(embedded_files
-			(file
-				(name "Conn_ASSMANN_WSW_Components_A-2004-2-4-LPS-N-R_eec.STEP")
-				(type other)
-				(checksum "037C7EF2BAEDA69218A6A809EC120225")
-			)
-		)
-		(model "kicad-embed://Conn_ASSMANN_WSW_Components_A-2004-2-4-LPS-N-R_eec.STEP"
+		(model "${KIPRJMOD}/KiCAD Library/3D-Models-lib/A-2004-2-4-LPS-N-R.STEP"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -9.25 7)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
