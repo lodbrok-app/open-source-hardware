@@ -1,20 +1,41 @@
-LTspice 24.1.9 for Windows
-Circuit: C:\Users\kesri\Documents\GitHub\Lodbrok\open-source-hardware\Hardware\RPI_Hat_Mating_Board\LT Spice Simulation\RPI_Hat_4Pin_Addresser_LTspice\RPI_Hat_4Pin_Addresser_Sim.net
-Start Time: Mon Nov 30 19:28:37 2026
+LTspice 24.0.12 for Windows
+Circuit: * C:\Users\kesri\OneDrive\Desktop\College Stuff\open-source-hardware\Hardware\RPI_Hat_Mating_Board\LT Spice Simulation\RPI_Hat_4Pin_Addresser_LTspice\RPI_Hat_4Pin_Addresser_Sim.asc
+Start Time: Sun Dec  6 14:01:24 2026
 solver = Normal
 Maximum thread count: 8
 tnom = 27
 temp = 27
-method = trap
-WARNING: Node id_b0_bot is floating.
-WARNING: Node n002 is floating.
-WARNING: Node n006 is floating.
-WARNING: Node n009 is floating.
-WARNING: Node n016 is floating.
+method = modified trap
+WARNING: Node ID_B0_BOT is floating.
+WARNING: Node N002 is floating.
+WARNING: Node N006 is floating.
+WARNING: Node N009 is floating.
+WARNING: Node N016 is floating.
 
+WARNING: Less than two connections to node n002.  This node is used by a§x3_b0.
+WARNING: Less than two connections to node n006.  This node is used by a§x3_b1.
+WARNING: Less than two connections to node n009.  This node is used by a§x4__b1.
+WARNING: Less than two connections to node n016.  This node is used by a§x4_b3.
+WARNING: Less than two connections to node id_c3_top.  This node is used by r25.
+WARNING: Less than two connections to node id_b3_top.  This node is used by r26.
+WARNING: Less than two connections to node id_a3_top.  This node is used by r33.
+WARNING: Less than two connections to node cs_0_b0.  This node is used by a§or_b4.
+WARNING: Less than two connections to node cs_1_b0.  This node is used by a§or_b5.
+WARNING: Less than two connections to node cs_2_b0.  This node is used by a§or_b6.
+WARNING: Less than two connections to node cs_3_b0.  This node is used by a§or_b7.
+WARNING: Less than two connections to node cs_3_b1.  This node is used by a§or_b8.
+WARNING: Less than two connections to node cs_2_b1.  This node is used by a§or_b9.
+WARNING: Less than two connections to node cs_1_b1.  This node is used by a§or_b10.
+WARNING: Less than two connections to node cs_0_b1.  This node is used by a§or_b11.
+WARNING: Less than two connections to node cs_0_b2.  This node is used by a§or_b12.
+WARNING: Less than two connections to node cs_1_b2.  This node is used by a§or_b13.
+WARNING: Less than two connections to node cs_2_b2.  This node is used by a§or_b14.
+WARNING: Less than two connections to node cs_3_b2.  This node is used by a§or_b15.
+WARNING: Less than two connections to node cs_3_b3.  This node is used by a§or_b16.
+WARNING: Less than two connections to node cs_2_b3.  This node is used by a§or_b17.
+WARNING: Less than two connections to node cs_1_b3.  This node is used by a§or_b18.
+WARNING: Less than two connections to node cs_0_b3.  This node is used by a§or_b19.
+WARNING: Less than two connections to node nc_01.  This node is used by v_4.
 Direct Newton iteration for .op point succeeded.
-Total elapsed time: 2.197 seconds.
-
-Files loaded:
-C:\Users\kesri\Documents\GitHub\Lodbrok\open-source-hardware\Hardware\RPI_Hat_Mating_Board\LT Spice Simulation\RPI_Hat_4Pin_Addresser_LTspice\RPI_Hat_4Pin_Addresser_Sim.net
+Total elapsed time: 1.151 seconds.
 

@@ -5,207 +5,6 @@
 	(uuid "fd79af7a-c1e1-4c52-9177-1c00ba64fdc5")
 	(paper "A2")
 	(lib_symbols
-		(symbol "74xGxx:74LVC1G00"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -5.08 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "74LVC1G00"
-				(at 7.62 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Single NAND Gate, Low-Voltage CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Single Gate NAND LVC CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "74LVC1G00_0_1"
-				(arc
-					(start 0 5.08)
-					(mid 5.0579 0)
-					(end 0 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.08) (xy -7.62 -5.08) (xy -7.62 5.08) (xy 0 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "74LVC1G00_1_1"
-				(pin input line
-					(at -15.24 2.54 0)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 -2.54 0)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output inverted
-					(at 12.7 0 180)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "74xGxx:74LVC1G32"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -13540,6 +13339,104 @@
 		(uuid "ff855aa6-ec83-4702-bea0-97410a02d2a5")
 	)
 	(symbol
+		(lib_id "74xGxx:74LVC1G32")
+		(at 368.3 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02ba19f9-5d15-4740-bf27-fbf1aa976523")
+		(property "Reference" "U17"
+			(at 376.174 224.282 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LVC1G32"
+			(at 376.174 226.822 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+			(at 368.3 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single OR Gate, Low-Voltage CMOS"
+			(at 368.3 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Logic" "OR"
+			(at 376.174 228.854 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "e8fbad17-ab7d-4d0d-a153-9bc43c82425f")
+		)
+		(pin "2"
+			(uuid "8df02e8a-19e3-4530-9797-39eb96ffef9f")
+		)
+		(pin "4"
+			(uuid "e5ed79a0-9b85-424e-8204-8ba70979c6df")
+		)
+		(pin "1"
+			(uuid "9a0b9f41-ed4b-4410-b609-7668f2085a1e")
+		)
+		(pin "5"
+			(uuid "232839c5-a79e-4f66-b193-7b71a5bad78c")
+		)
+		(instances
+			(project "RPI_Hat_Mating_Board"
+				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
+					(reference "U17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Piezo_ADC-altium-import:CH_GND_EARTH")
 		(at -86.36 1393.19 0)
 		(unit 1)
@@ -17010,104 +16907,6 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:74LVC1G00")
-		(at 368.3 275.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "20ed9631-de23-4587-ab1b-7cf71e395255")
-		(property "Reference" "U18"
-			(at 379.73 265.684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74LVC1G00"
-			(at 379.73 268.224 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 368.3 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf"
-			(at 368.3 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single NAND Gate, Low-Voltage CMOS"
-			(at 368.3 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Logic" "NAND"
-			(at 379.984 270.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "59c48394-10dd-4af2-b3d7-975cff63f99a")
-		)
-		(pin "1"
-			(uuid "4b6801fd-fcce-455c-9244-809aa22b9a70")
-		)
-		(pin "3"
-			(uuid "b6d0dc6d-1947-45c5-83cb-04ae97b98b75")
-		)
-		(pin "4"
-			(uuid "11cebb0e-da3c-4f75-87b5-93e1dcaf1e52")
-		)
-		(pin "5"
-			(uuid "33c821b0-e4fe-4751-b101-d4deff3eaec8")
-		)
-		(instances
-			(project "RPI_Hat_Mating_Board"
-				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
-					(reference "U18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Piezo_ADC-altium-import:GND_SIGNAL_GROUND")
 		(at 223.52 278.13 0)
 		(unit 1)
@@ -18247,104 +18046,6 @@
 			(project "RPI_Hat_Mating_Board"
 				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G00")
-		(at 368.3 358.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26e17fe5-860d-4d9d-8035-3aba29227dac")
-		(property "Reference" "U25"
-			(at 379.73 348.234 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74LVC1G00"
-			(at 379.73 350.774 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 368.3 358.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf"
-			(at 368.3 358.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single NAND Gate, Low-Voltage CMOS"
-			(at 368.3 358.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Logic" "NAND"
-			(at 379.984 353.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "190c0e98-5f9e-40a7-ae84-cf7dba1c3414")
-		)
-		(pin "1"
-			(uuid "109fd832-7faa-4c24-96a1-d7b81b2d735d")
-		)
-		(pin "3"
-			(uuid "75957fa5-a721-46d8-b071-19e22602a288")
-		)
-		(pin "4"
-			(uuid "c70aacb4-3262-4e58-a923-891e91fa4a95")
-		)
-		(pin "5"
-			(uuid "a6590528-8688-405b-971a-7a42d894cb0d")
-		)
-		(instances
-			(project "RPI_Hat_Mating_Board"
-				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
-					(reference "U25")
 					(unit 1)
 				)
 			)
@@ -20404,6 +20105,104 @@
 		)
 	)
 	(symbol
+		(lib_id "74xGxx:74LVC1G32")
+		(at 368.3 316.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f753ee7-7b37-4c59-8a51-f97dc6806b98")
+		(property "Reference" "U16"
+			(at 376.174 304.292 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LVC1G32"
+			(at 376.174 306.832 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+			(at 368.3 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single OR Gate, Low-Voltage CMOS"
+			(at 368.3 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Logic" "OR"
+			(at 376.174 308.864 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "2cb190a9-e717-4704-bfce-59708d538a29")
+		)
+		(pin "2"
+			(uuid "6aed3b4e-3f03-4e14-a4c2-61422e5d0041")
+		)
+		(pin "4"
+			(uuid "f23d3bb0-98b4-4fb7-af10-8134c7fd1300")
+		)
+		(pin "1"
+			(uuid "6377c4dd-b78c-4e7b-a27b-d0550b399ce4")
+		)
+		(pin "5"
+			(uuid "3e773c69-6322-480d-9b55-e4bd6088931e")
+		)
+		(instances
+			(project "RPI_Hat_Mating_Board"
+				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
+					(reference "U16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Piezo_ADC-altium-import:GND_SIGNAL_GROUND")
 		(at 127 236.22 0)
 		(unit 1)
@@ -20472,6 +20271,104 @@
 			(project "RPI_Hat_Mating_Board"
 				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
 					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G32")
+		(at 368.3 275.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4448fcb7-e925-496c-8b90-19f61a553eaa")
+		(property "Reference" "U18"
+			(at 376.174 263.652 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LVC1G32"
+			(at 376.174 266.192 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+			(at 368.3 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single OR Gate, Low-Voltage CMOS"
+			(at 368.3 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Logic" "OR"
+			(at 376.174 268.224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "2b210875-9b45-4412-aa08-b583211f6130")
+		)
+		(pin "2"
+			(uuid "803cacab-4171-4fc5-b780-3aeead1bac59")
+		)
+		(pin "4"
+			(uuid "667cc305-75fd-4c00-8745-02ecedd76beb")
+		)
+		(pin "1"
+			(uuid "d3be4f1c-1674-4a8d-b3f8-2011bf05efd6")
+		)
+		(pin "5"
+			(uuid "547cd2d9-a95b-43f5-97e5-e85e1482db09")
+		)
+		(instances
+			(project "RPI_Hat_Mating_Board"
+				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
+					(reference "U18")
 					(unit 1)
 				)
 			)
@@ -21221,6 +21118,104 @@
 			(project "RPI_Hat_Mating_Board"
 				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
 					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G32")
+		(at 368.3 358.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a93123e-b381-4b0c-a47f-1d796dba8cf7")
+		(property "Reference" "U15"
+			(at 376.174 346.202 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LVC1G32"
+			(at 376.174 348.742 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+			(at 368.3 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single OR Gate, Low-Voltage CMOS"
+			(at 368.3 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Logic" "OR"
+			(at 376.174 350.774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "60f20331-46a4-4154-ad50-5b1575e32073")
+		)
+		(pin "2"
+			(uuid "e41e82aa-d09c-40f3-b55b-c63272019957")
+		)
+		(pin "4"
+			(uuid "b62d57a8-b161-4e8e-8e30-0f456db69b32")
+		)
+		(pin "1"
+			(uuid "85db64ba-43ca-47ec-bc82-9eb23f628446")
+		)
+		(pin "5"
+			(uuid "9a13ebd4-6cc0-45dc-bd71-b2d120268b61")
+		)
+		(instances
+			(project "RPI_Hat_Mating_Board"
+				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
+					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -25179,104 +25174,6 @@
 			(project "RPI_Hat_Mating_Board"
 				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
 					(reference "#PWR064")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G00")
-		(at 368.3 236.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7f12101b-5369-4170-ad99-fdfa3137d06a")
-		(property "Reference" "U17"
-			(at 379.73 226.314 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74LVC1G00"
-			(at 379.73 228.854 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 368.3 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf"
-			(at 368.3 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single NAND Gate, Low-Voltage CMOS"
-			(at 368.3 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Logic" "NAND"
-			(at 379.984 231.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "33505fff-9ecd-4988-8941-5702585780df")
-		)
-		(pin "1"
-			(uuid "eae09b23-d6d0-4af6-889a-3cc81a402103")
-		)
-		(pin "3"
-			(uuid "f4ab3b8d-c230-4144-8dcc-5c6ac539f06e")
-		)
-		(pin "4"
-			(uuid "6a908760-a755-480c-a307-8402431701b9")
-		)
-		(pin "5"
-			(uuid "bb5012fd-3d0a-4cff-bd98-e32b642e8d7d")
-		)
-		(instances
-			(project "RPI_Hat_Mating_Board"
-				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
-					(reference "U17")
 					(unit 1)
 				)
 			)
@@ -31453,104 +31350,6 @@
 			(project "RPI_Hat_Mating_Board"
 				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G00")
-		(at 368.3 316.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ca6085fa-98d8-434a-8e0a-fbf79e33ca89")
-		(property "Reference" "U16"
-			(at 379.73 306.324 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74LVC1G00"
-			(at 379.73 308.864 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 368.3 316.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf"
-			(at 368.3 316.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single NAND Gate, Low-Voltage CMOS"
-			(at 368.3 316.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Logic" "NAND"
-			(at 379.984 311.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e1823441-ad7d-4f8c-8a22-a60b111aaea2")
-		)
-		(pin "1"
-			(uuid "2b1e6220-04ba-4835-8d0b-65ea642b0434")
-		)
-		(pin "3"
-			(uuid "fbe42e6b-8b99-4272-9930-b779748fcc15")
-		)
-		(pin "4"
-			(uuid "c9678e84-8339-43d9-8c30-457f8871c442")
-		)
-		(pin "5"
-			(uuid "d81d91ad-c7a0-4d0d-a6b3-a3c57f6a8b34")
-		)
-		(instances
-			(project "RPI_Hat_Mating_Board"
-				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
-					(reference "U16")
 					(unit 1)
 				)
 			)
