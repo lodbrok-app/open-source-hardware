@@ -6751,16 +6751,6 @@
 		)
 		(uuid "033f941a-414d-4eec-856d-eed3dc53b979")
 	)
-	(label "SCLK_DIFF_P_3"
-		(at 123.19 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0378b069-7355-456f-92da-88522da7ec88")
-	)
 	(label "SPI1 CS"
 		(at 374.65 132.08 0)
 		(effects
@@ -6820,6 +6810,16 @@
 			(justify left bottom)
 		)
 		(uuid "0e89f67c-6ac1-49e7-b283-1c2ce8b4543f")
+	)
+	(label "CS_DIFF_P_2"
+		(at 123.19 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f2eb9a8-657d-4455-a7ac-92c20cccd526")
 	)
 	(label "Board_Active"
 		(at 386.08 289.56 0)
@@ -7041,16 +7041,6 @@
 		)
 		(uuid "3a741dc5-0270-4ecd-9aa1-63c688b36401")
 	)
-	(label "GPIO 27"
-		(at 355.6 284.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3f3d663f-0c5a-4f4e-9494-12be5e69b68f")
-	)
 	(label "SPI2 CS"
 		(at 374.65 91.44 0)
 		(effects
@@ -7060,6 +7050,26 @@
 			(justify left bottom)
 		)
 		(uuid "3f56d737-97e0-48cc-a641-9d60ccd23df3")
+	)
+	(label "CS_DIFF_N_2"
+		(at 123.19 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40e985a8-293e-40ab-9c71-caa7553d0097")
+	)
+	(label "CS_DIFF_P_1"
+		(at 123.19 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41e4358a-b2f6-4b03-b0e9-7e3babc7a926")
 	)
 	(label "SPI2 CE0"
 		(at 346.71 93.98 180)
@@ -7141,26 +7151,6 @@
 		)
 		(uuid "4ebe2eaa-e11c-4669-9e0a-0a103ab1216e")
 	)
-	(label "SCLK_DIFF_N_4"
-		(at 123.19 161.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4f7840b4-9fcb-42b4-84de-922d9fd238f4")
-	)
-	(label "CS_DIFF_N_2"
-		(at 64.77 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "54d4c873-c49d-4d55-8f79-5b6d33a1efba")
-	)
 	(label "SDATA_DIFF_N_3"
 		(at 123.19 262.89 0)
 		(effects
@@ -7200,16 +7190,6 @@
 			(justify right bottom)
 		)
 		(uuid "58ec1fe3-7115-4764-a183-f3114854c264")
-	)
-	(label "GPIO 25"
-		(at 355.6 274.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5c1b866c-a289-474f-a5be-63d4b0ba6fc0")
 	)
 	(label "SPI5 CS"
 		(at 128.27 69.85 0)
@@ -7301,6 +7281,16 @@
 		)
 		(uuid "6e11c284-2bdf-4ced-bd41-8b78e52b30f6")
 	)
+	(label "GPIO 26"
+		(at 355.6 284.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6e4ab4dd-33b6-477e-8a13-26c0951a9220")
+	)
 	(label "B_Bottom"
 		(at 199.39 62.23 0)
 		(effects
@@ -7331,6 +7321,16 @@
 		)
 		(uuid "74b39ed1-5673-4328-8598-8bdf3ff23479")
 	)
+	(label "SCLK_DIFF_N_4"
+		(at 64.77 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "74bfddce-8972-4beb-88c3-2535da5de957")
+	)
 	(label "C_Bottom"
 		(at 199.39 64.77 0)
 		(effects
@@ -7340,16 +7340,6 @@
 			(justify left bottom)
 		)
 		(uuid "7c627b62-3957-415d-a871-b9bb5213ffbc")
-	)
-	(label "SCLK_DIFF_P_4"
-		(at 123.19 158.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7dd5b210-7ee6-4ad2-98c0-6ce75f0c6a86")
 	)
 	(label "SCLK_DIFF_N_2"
 		(at 59.69 163.83 180)
@@ -7370,6 +7360,16 @@
 			(justify left bottom)
 		)
 		(uuid "7f9d9ce7-96fc-4a5b-bb8a-50f4f0a2bf53")
+	)
+	(label "GPIO 27"
+		(at 355.6 269.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "828d85d9-54fa-4c3f-9eef-71a9a6b6a647")
 	)
 	(label "GPIO 27"
 		(at 102.87 342.9 180)
@@ -7501,6 +7501,16 @@
 		)
 		(uuid "a751e464-684b-409f-8544-f403f71720f7")
 	)
+	(label "SCLK_DIFF_N_3"
+		(at 64.77 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a8f872c5-07e1-433a-a02f-6b82f3f3afff")
+	)
 	(label "Board_Active_Logic"
 		(at 327.66 154.94 180)
 		(effects
@@ -7550,16 +7560,6 @@
 			(justify right bottom)
 		)
 		(uuid "b7491b48-98f5-4624-a278-27b47b20b4aa")
-	)
-	(label "CS_DIFF_N_1"
-		(at 64.77 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b7f67f4f-681b-4b92-a7d4-96f026db47c1")
 	)
 	(label "B_Bottom"
 		(at 180.34 135.89 180)
@@ -7631,16 +7631,6 @@
 		)
 		(uuid "c1374fd4-39f9-4a1a-b6a1-176c8d6a58df")
 	)
-	(label "SCLK_DIFF_N_3"
-		(at 123.19 166.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c189b5af-da11-471d-b302-61a296069914")
-	)
 	(label "A_Bottom"
 		(at 181.61 77.47 0)
 		(effects
@@ -7671,16 +7661,6 @@
 		)
 		(uuid "c5d07813-53ba-4aa5-a598-1642a80afdf6")
 	)
-	(label "CS_DIFF_P_2"
-		(at 64.77 80.01 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c710f58c-4b02-4744-b15b-b6992d43c499")
-	)
 	(label "SCLK_DIFF_P_4"
 		(at 502.92 154.94 0)
 		(effects
@@ -7690,6 +7670,16 @@
 			(justify left bottom)
 		)
 		(uuid "c73de88e-8960-4dd4-a32d-780472c8e666")
+	)
+	(label "SCLK_DIFF_P_3"
+		(at 64.77 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c79c5551-6c82-4a0a-a769-01cb47e9baba")
 	)
 	(label "SPI MOSI"
 		(at 102.87 365.76 180)
@@ -7701,15 +7691,15 @@
 		)
 		(uuid "c8f664ed-399b-45b2-ba75-0c292ea6b76b")
 	)
-	(label "GPIO 26"
-		(at 355.6 279.4 180)
+	(label "GPIO 22"
+		(at 355.6 274.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "cb6fbf9f-e7ef-4445-b5d8-74dd9f30530d")
+		(uuid "cf1278fc-da2f-4e0d-b6c6-61b70b85a497")
 	)
 	(label "SDATA_DIFF_P_2"
 		(at 59.69 257.81 180)
@@ -7721,6 +7711,16 @@
 		)
 		(uuid "cf7faa1e-22b6-4f0d-ad2b-12ba6e479c1a")
 	)
+	(label "GPIO 25"
+		(at 355.6 279.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cfd9175f-82e5-4ad8-8ec3-8d5ba65bfdb7")
+	)
 	(label "SDATA_DIFF_N_2"
 		(at 502.92 101.6 0)
 		(effects
@@ -7731,6 +7731,16 @@
 		)
 		(uuid "d17f3c56-dddc-470c-a2f2-792e1d2e1160")
 	)
+	(label "SCLK_DIFF_P_4"
+		(at 64.77 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d2f7c934-4395-4301-ae3c-afcae194521b")
+	)
 	(label "SPI0 CS"
 		(at 64.77 67.31 180)
 		(effects
@@ -7740,16 +7750,6 @@
 			(justify right bottom)
 		)
 		(uuid "d4ff46aa-4849-443a-9a6a-0163719f4ef6")
-	)
-	(label "GPIO 22"
-		(at 355.6 269.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d59dec11-5493-4827-acab-2f3550c7de12")
 	)
 	(label "SCLK_DIFF_N_2"
 		(at 502.92 86.36 0)
@@ -7841,15 +7841,15 @@
 		)
 		(uuid "f1301c9b-71c4-4294-a2ae-d599b99e317d")
 	)
-	(label "CS_DIFF_P_1"
-		(at 64.77 69.85 180)
+	(label "CS_DIFF_N_1"
+		(at 123.19 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "f52c1d96-905a-4e9a-a552-c28413b7e6a5")
+		(uuid "f3ab6a3e-f28a-44f3-b517-456cc52ad044")
 	)
 	(label "SPI0 SCLK"
 		(at 59.69 153.67 180)
@@ -9374,7 +9374,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Left"
+		(property "Footprint" "Footprints-lib:SamTech SMD Female Header 02x02"
 			(at 194.31 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10860,7 +10860,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Left"
+		(property "Footprint" "Footprints-lib:SamTech SMD Header"
 			(at 234.95 62.23 0)
 			(hide yes)
 			(show_name no)
