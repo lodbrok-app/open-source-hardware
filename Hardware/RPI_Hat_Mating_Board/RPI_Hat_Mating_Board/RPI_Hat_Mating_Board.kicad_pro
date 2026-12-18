@@ -170,7 +170,7 @@
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
-          "td_ontrackend": false,
+          "td_ontrackend": true,
           "td_onvia": true
         }
       ],
@@ -867,7 +867,7 @@
         "uuid": "fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
       }
     ],
-    "used_designators": "Thermistor1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

@@ -1,0 +1,7 @@
+(version 1)
+
+# v2: keep every copper pour at least 1.5 mm away from chassis (CH_GND) copper,
+# so the RJ45 shield / standoff ring is isolated from logic ground and the planes.
+(rule "chassis_isolation_from_pours"
+	(constraint clearance (min 1.5mm))
+	(condition "A.NetName == 'CH_GND' && B.Type == 'Zone' && B.NetName != 'CH_GND'"))
