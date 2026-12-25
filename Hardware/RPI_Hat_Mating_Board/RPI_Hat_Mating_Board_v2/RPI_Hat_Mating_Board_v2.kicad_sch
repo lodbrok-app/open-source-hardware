@@ -16126,7 +16126,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "STAND_OFF_M3_2mm_NS_SMT"
+		(property "Value" "STAND_OFF_M2.5_16mm_NS_SMT"
 			(at 590.55 259.08 90)
 			(hide yes)
 			(show_name no)
@@ -16138,7 +16138,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "Piezo_Footprints:9774020960"
+		(property "Footprint" "Piezo_Footprints:971160151"
 			(at 593.09 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -16160,7 +16160,7 @@
 				)
 			)
 		)
-		(property "Description" "WA-SMST SMT Steel Spacer, M3 - Ø3.3, 2mm stand-off, Internal non Stop"
+		(property "Description" "Hex standoff, steel, M2.5x0.45, 16mm body, 6mm stud, male/female"
 			(at 593.09 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -16171,7 +16171,7 @@
 				)
 			)
 		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
+		(property "MIN OPERATING TEMPERATURE" ""
 			(at 590.55 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -16183,7 +16183,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MAX OPERATING TEMPERATURE" "150°C"
+		(property "MAX OPERATING TEMPERATURE" ""
 			(at 590.55 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -16195,7 +16195,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "CASE/PACKAGE" "NS"
+		(property "CASE/PACKAGE" ""
 			(at 590.55 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -16207,7 +16207,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MRPN" "MRPN-0000185"
+		(property "MRPN" ""
 			(at 590.55 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -16219,7 +16219,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MOUNTING TECHNOLOGY" "SMT"
+		(property "MOUNTING TECHNOLOGY" "Screw"
 			(at 590.55 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -16244,6 +16244,54 @@
 			)
 		)
 		(property "ROHS COMPLIANT" "Yes"
+			(at 590.55 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 590.55 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "971160151"
+			(at 590.55 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Digikey" "https://www.digikey.com/en/products/detail/w-rth-elektronik/971160151/6174641"
+			(at 590.55 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Digikey Part #" "732-10422-ND"
 			(at 590.55 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -23212,7 +23260,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "STAND_OFF_M3_2mm_NS_SMT"
+		(property "Value" "STAND_OFF_M2.5_16mm_NS_SMT"
 			(at 570.23 259.08 90)
 			(hide yes)
 			(show_name no)
@@ -23224,7 +23272,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "Piezo_Footprints:9774020960"
+		(property "Footprint" "Piezo_Footprints:971160151"
 			(at 572.77 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -23246,7 +23294,7 @@
 				)
 			)
 		)
-		(property "Description" "WA-SMST SMT Steel Spacer, M3 - Ø3.3, 2mm stand-off, Internal non Stop"
+		(property "Description" "Hex standoff, steel, M2.5x0.45, 16mm body, 6mm stud, male/female"
 			(at 572.77 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -23257,7 +23305,7 @@
 				)
 			)
 		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
+		(property "MIN OPERATING TEMPERATURE" ""
 			(at 570.23 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -23269,7 +23317,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MAX OPERATING TEMPERATURE" "150°C"
+		(property "MAX OPERATING TEMPERATURE" ""
 			(at 570.23 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -23281,7 +23329,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "CASE/PACKAGE" "NS"
+		(property "CASE/PACKAGE" ""
 			(at 570.23 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -23293,7 +23341,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MRPN" "MRPN-0000185"
+		(property "MRPN" ""
 			(at 570.23 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -23305,7 +23353,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MOUNTING TECHNOLOGY" "SMT"
+		(property "MOUNTING TECHNOLOGY" "Screw"
 			(at 570.23 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -23330,6 +23378,54 @@
 			)
 		)
 		(property "ROHS COMPLIANT" "Yes"
+			(at 570.23 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 570.23 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "971160151"
+			(at 570.23 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Digikey" "https://www.digikey.com/en/products/detail/w-rth-elektronik/971160151/6174641"
+			(at 570.23 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Digikey Part #" "732-10422-ND"
 			(at 570.23 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -28988,7 +29084,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "STAND_OFF_M3_2mm_NS_SMT"
+		(property "Value" "STAND_OFF_M2.5_16mm_NS_SMT"
 			(at 560.07 259.08 90)
 			(hide yes)
 			(show_name no)
@@ -29000,7 +29096,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "Piezo_Footprints:9774020960"
+		(property "Footprint" "Piezo_Footprints:971160151"
 			(at 562.61 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -29022,7 +29118,7 @@
 				)
 			)
 		)
-		(property "Description" "WA-SMST SMT Steel Spacer, M3 - Ø3.3, 2mm stand-off, Internal non Stop"
+		(property "Description" "Hex standoff, steel, M2.5x0.45, 16mm body, 6mm stud, male/female"
 			(at 562.61 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -29033,7 +29129,7 @@
 				)
 			)
 		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
+		(property "MIN OPERATING TEMPERATURE" ""
 			(at 560.07 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -29045,7 +29141,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MAX OPERATING TEMPERATURE" "150°C"
+		(property "MAX OPERATING TEMPERATURE" ""
 			(at 560.07 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -29057,7 +29153,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "CASE/PACKAGE" "NS"
+		(property "CASE/PACKAGE" ""
 			(at 560.07 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -29069,7 +29165,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MRPN" "MRPN-0000185"
+		(property "MRPN" ""
 			(at 560.07 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -29081,7 +29177,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MOUNTING TECHNOLOGY" "SMT"
+		(property "MOUNTING TECHNOLOGY" "Screw"
 			(at 560.07 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -29106,6 +29202,54 @@
 			)
 		)
 		(property "ROHS COMPLIANT" "Yes"
+			(at 560.07 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 560.07 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "971160151"
+			(at 560.07 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Digikey" "https://www.digikey.com/en/products/detail/w-rth-elektronik/971160151/6174641"
+			(at 560.07 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Digikey Part #" "732-10422-ND"
 			(at 560.07 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -30163,7 +30307,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "STAND_OFF_M3_2mm_NS_SMT"
+		(property "Value" "STAND_OFF_M2.5_16mm_NS_SMT"
 			(at 580.39 259.08 90)
 			(hide yes)
 			(show_name no)
@@ -30175,7 +30319,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "Piezo_Footprints:9774020960"
+		(property "Footprint" "Piezo_Footprints:971160151"
 			(at 582.93 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -30197,7 +30341,7 @@
 				)
 			)
 		)
-		(property "Description" "WA-SMST SMT Steel Spacer, M3 - Ø3.3, 2mm stand-off, Internal non Stop"
+		(property "Description" "Hex standoff, steel, M2.5x0.45, 16mm body, 6mm stud, male/female"
 			(at 582.93 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -30208,7 +30352,7 @@
 				)
 			)
 		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
+		(property "MIN OPERATING TEMPERATURE" ""
 			(at 580.39 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -30220,7 +30364,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MAX OPERATING TEMPERATURE" "150°C"
+		(property "MAX OPERATING TEMPERATURE" ""
 			(at 580.39 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -30232,7 +30376,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "CASE/PACKAGE" "NS"
+		(property "CASE/PACKAGE" ""
 			(at 580.39 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -30244,7 +30388,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MRPN" "MRPN-0000185"
+		(property "MRPN" ""
 			(at 580.39 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -30256,7 +30400,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MOUNTING TECHNOLOGY" "SMT"
+		(property "MOUNTING TECHNOLOGY" "Screw"
 			(at 580.39 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -30281,6 +30425,54 @@
 			)
 		)
 		(property "ROHS COMPLIANT" "Yes"
+			(at 580.39 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 580.39 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "971160151"
+			(at 580.39 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Digikey" "https://www.digikey.com/en/products/detail/w-rth-elektronik/971160151/6174641"
+			(at 580.39 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Digikey Part #" "732-10422-ND"
 			(at 580.39 259.08 0)
 			(hide yes)
 			(show_name no)
