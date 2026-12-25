@@ -1,0 +1,164 @@
+(footprint "SamTech SMD Header"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J7"
+		(at 0.7 -1.9375 270)
+		(unlocked yes)
+		(layer "Eco1.User")
+		(uuid "42c86313-c9a4-4cbe-ba4a-9ab8e63439fe")
+		(effects
+			(font
+				(size 0.84 0.84)
+				(thickness 0.118)
+			)
+		)
+	)
+	(property "Value" "Conn_01x04"
+		(at -1.5 -1.9375 270)
+		(unlocked yes)
+		(layer "Eco1.User")
+		(uuid "c35bc384-e632-4838-9488-0ee4b3487671")
+		(effects
+			(font
+				(size 0.84 0.84)
+				(thickness 0.118)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d07338a9-9c0b-4194-90bb-119d7b1de743")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "SamTech Male Connector"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aeddc134-5be7-4dea-a7d2-3d9d181c0bc6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Connector*:*_1x??_*")
+	(sheetname "/")
+	(sheetfile "RPI_Hat_Mating_Board_v2.kicad_sch")
+	(attr board_only)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 -6.6)
+		(end 0 -6.35)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "9111f232-355f-4eb2-a81a-4810ac1d3002")
+	)
+	(fp_line
+		(start -0.762 -6.472)
+		(end -0.762 2.672)
+		(stroke
+			(width 0.03)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c14581fe-4066-4dae-a8c9-6b05b1105a52")
+	)
+	(fp_line
+		(start -0.762 -6.472)
+		(end 2.032 -6.472)
+		(stroke
+			(width 0.03)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "52ae5544-1f57-4674-a9aa-5251321d5338")
+	)
+	(fp_line
+		(start -0.762 2.672)
+		(end 2.032 2.672)
+		(stroke
+			(width 0.03)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "29fcc01d-ce4d-43dd-aeb1-4dbe426d13a7")
+	)
+	(fp_line
+		(start 2.032 2.672)
+		(end 2.032 -6.472)
+		(stroke
+			(width 0.03)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "778b1af6-22eb-43be-a325-1df7f8b4ea0f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -7.36 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4c6d3513-fb06-480c-9d67-975d3856a8ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 -4.515)
+		(size 0.711 3.125)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "0ca40c8a-5ab7-4dd9-9e14-0428e9d73520")
+	)
+	(pad "2" smd roundrect
+		(at 1.27 -4.515)
+		(size 0.711 3.125)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "be317b18-6897-41bc-9901-34f124add532")
+	)
+	(pad "3" smd roundrect
+		(at 0 0.64)
+		(size 0.711 3.125)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "ebdb2965-43ce-4451-bf97-19ea2c0247f7")
+	)
+	(pad "4" smd roundrect
+		(at 1.27 0.64)
+		(size 0.711 3.125)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "45f10f6b-93ba-40d8-ae13-763c45474ec1")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/KiCAD Library/3D-Models-lib/ftr-102-57-l-d.stp"
+		(offset
+			(xyz -0.62 2.5 1.27)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

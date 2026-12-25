@@ -3,12 +3,12 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(property "Reference" "MP1"
+	(property "Reference" "MP4"
 		(at 2.836925 -4.401556 180)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "eaf20603-8d6d-4e3b-88f4-e9bfd8014b7b")
+		(uuid "d98339ae-622b-42b0-87e1-99e3237aad76")
 		(effects
 			(font
 				(size 0.508 0.508)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "522fea01-0b21-413c-9653-e4cfdca8a304")
+		(uuid "f3165ce2-c3db-46a5-af2e-7e3934c02bb2")
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -33,7 +33,7 @@
 		(at 0 0 0)
 		(layer "B.Fab")
 		(hide yes)
-		(uuid "3a300b71-9d2d-4596-8e1a-74f869a781e4")
+		(uuid "bb727808-4301-4143-b00d-58aab135eab6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(at 0 0 0)
 		(layer "B.Fab")
 		(hide yes)
-		(uuid "23ad194f-8ab6-4cf7-b6b5-7306b83ccc34")
+		(uuid "f86948ef-9375-4845-804d-9618e80d6016")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3db14cf3-6d4b-478b-9a01-80b1b28c9601")
+		(uuid "74e30b0f-04be-4460-ae7e-416cb093c3df")
 		(effects
 			(font
 				(size 1 1)
@@ -71,7 +71,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bc65b066-f523-404a-966c-7898b701b9b7")
+		(uuid "fccd6c15-6867-4a8b-93f1-293932c91f61")
 		(effects
 			(font
 				(size 1 1)
@@ -84,7 +84,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a5a437b9-bc2f-4a66-b9f8-2a901f2ba6fd")
+		(uuid "195652d7-1cdb-4146-b95a-1f7584fe63d8")
 		(effects
 			(font
 				(size 1 1)
@@ -97,7 +97,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "96aa0fb8-52da-48d5-9997-dbc95a6a8455")
+		(uuid "c5acbee0-53de-4f1d-ad3e-2ea0e0cddf0f")
 		(effects
 			(font
 				(size 1 1)
@@ -110,7 +110,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cd84b37c-d25d-4ce4-9ca1-93aa009062df")
+		(uuid "68f8bf6d-8d36-4544-928b-361ee00ed914")
 		(effects
 			(font
 				(size 1 1)
@@ -123,7 +123,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e9c5f583-1113-44b3-941f-2b4b01eb9e91")
+		(uuid "1f796a99-af89-45e0-aca0-4fe302a3c602")
 		(effects
 			(font
 				(size 1 1)
@@ -136,7 +136,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bcda9c06-4fad-401e-8aea-1ba0bf86dc3e")
+		(uuid "a6dfa5d7-2994-4c37-8fb3-4591214bc2ae")
 		(effects
 			(font
 				(size 1 1)
@@ -146,29 +146,29 @@
 	)
 	(property ki_fp_filters "*9774020960*")
 	(sheetname "/")
-	(sheetfile "RPI_Hat_Mating_Board.kicad_sch")
+	(sheetfile "RPI_Hat_Mating_Board_v2.kicad_sch")
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center 0 0)
-		(end 3.25 0)
+		(end 3 0)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
 		(fill no)
 		(layer "B.CrtYd")
-		(uuid "c1924266-e975-494e-9a5f-2e99bbea1ef4")
+		(uuid "38d8f922-6988-46b9-acf5-f1e93bc8a543")
 	)
 	(fp_circle
 		(center 0 0)
-		(end 3.25 0)
+		(end 3 0)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "b7f8faeb-c475-49e0-bb16-8ba16ddad75a")
+		(uuid "a64105d3-e7b0-4f62-8911-345a78f7dcc0")
 	)
 	(fp_circle
 		(center 0 0)
@@ -179,7 +179,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "e6375a68-7197-4be1-bbcf-c7d69112b904")
+		(uuid "01aa3201-ad42-4008-af34-f9039b36fa41")
 	)
 	(fp_circle
 		(center 0 0)
@@ -190,13 +190,13 @@
 		)
 		(fill no)
 		(layer "User.5")
-		(uuid "194ad9b4-f838-4d98-bf94-097904adbf7a")
+		(uuid "173f86d5-2714-413a-8dd8-02c37f04d0c9")
 	)
 	(fp_text user "${REFERENCE}"
 		(at -0.000005 -0.187305 180)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "06c9cd1f-b685-4631-a9c8-99c4c8608009")
+		(uuid "4d2254d1-0edd-4a4c-bd73-171e7ed1fdeb")
 		(effects
 			(font
 				(face "Arial")
@@ -204,7 +204,7 @@
 				(thickness 0.15)
 			)
 		)
-		(render_cache "MP1" 180
+		(render_cache "MP4" 180
 			(polygon
 				(pts
 					(xy 1.260849 -0.57948) (xy 1.260849 0.369608) (xy 1.072393 0.369608) (xy 0.848392 -0.302681) (xy 0.803211 -0.443244)
@@ -229,33 +229,50 @@
 			)
 			(polygon
 				(pts
-					(xy -1.116661 -0.57948) (xy -1.000449 -0.57948) (xy -1.000449 0.162918) (xy -0.954205 0.124443)
-					(xy -0.89041 0.082654) (xy -0.823273 0.046327) (xy -0.768081 0.022471) (xy -0.768081 0.133259)
-					(xy -0.831285 0.166883) (xy -0.887912 0.204282) (xy -0.938476 0.245433) (xy -0.984865 0.291663)
-					(xy -1.018604 0.334105) (xy -1.041763 0.373301) (xy -1.116661 0.373301)
+					(xy -1.051457 -0.353286) (xy -0.640905 -0.353286) (xy -0.640905 -0.247114) (xy -1.07275 0.365915)
+					(xy -1.16767 0.365915) (xy -1.16767 0.179421) (xy -1.051457 0.179421) (xy -0.755156 -0.247114)
+					(xy -1.051457 -0.247114) (xy -1.051457 0.179421) (xy -1.16767 0.179421) (xy -1.16767 -0.247114)
+					(xy -1.295481 -0.247114) (xy -1.295481 -0.353286) (xy -1.16767 -0.353286) (xy -1.16767 -0.57948)
+					(xy -1.051457 -0.57948)
 				)
 			)
 		)
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
-		(size 6.2 6.2)
+		(size 5.75 5.75)
 		(drill 2.75)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "6052e011-6d01-4504-a055-ff8820d865df")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "a80cbf17-69d4-44e4-815a-7d3e5f20be5a")
 		(padstack
 			(mode front_inner_back)
 			(layer "Inner"
 				(shape circle)
-				(size 6.5 6.5)
+				(size 5.75 5.75)
 			)
 			(layer "B.Cu"
 				(shape circle)
-				(size 6.5 6.5)
+				(size 5.75 5.75)
 				(zone_connect -1)
 			)
 		)
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Mounting_Wuerth.3dshapes/Mounting_Wuerth_WA-SMST-3.3mm_H2mm_9774020960.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

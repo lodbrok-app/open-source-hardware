@@ -7537,7 +7537,7 @@
 		)
 		(uuid "7814e35a-52b3-4155-9648-57585336d360")
 	)
-	(text "Program: hold TP1 (ID_WP) low, then use rpi-eeprom tools (eepmake / eepflash.sh)."
+	(text "Program: hold TP23 (ID_WP) low, then use rpi-eeprom tools (eepmake / eepflash.sh)."
 		(exclude_from_sim no)
 		(at 247.904 256.032 0)
 		(effects
@@ -7652,7 +7652,7 @@
 		)
 		(uuid "c2fda811-052d-492a-ae42-41966e36d9c6")
 	)
-	(text "v2 additions:\n- R11-R26 series source termination (fit 33R: PCB V1 has no far-end termination on CS/SCLK)\n- R27-R30 100R SDATA termination at U3\n- U13-U16 ESD arrays (clamp about -0.7 V / +6 V relative to hat GND)\n- D1-D4 5V port TVS, F1-F4 per-port PTC fuses\n- C4-C12 gate decoupling, C14 (3V3) / C15 (5V0) bulk\n- R31/C13 chassis RC (bypassed if metal standoffs land on the Pi's GND-plated holes)\n- Enables: U1/U2/U3 G tied low; G-bar to Board_Active via R32/R34/R36 (default)\n  or to GND via R33/R35/R37 (always on)"
+	(text "v2 additions:\n- R11-R26 series source termination (fit 33R: PCB V1 has no far-end termination on CS/SCLK)\n- R27-R30 100R SDATA termination at U3\n- U13-U16 ESD arrays: NOT FITTED, not on the PCB (U1-U3 bus pins are rated 8 kV contact / 15 kV air)\n- D1-D4 5V port TVS, F1-F4 per-port PTC fuses\n- C4-C12 gate decoupling, C14 (3V3) / C15 (5V0) bulk\n- R31/C13 chassis RC (bypassed if metal standoffs land on the Pi's GND-plated holes)\n- Enables: U1/U2/U3 G tied low; G-bar to Board_Active via R32/R34/R36 (default)\n  or to GND via R33/R35/R37 (always on)"
 		(exclude_from_sim no)
 		(at 640 355 0)
 		(effects
@@ -7697,7 +7697,7 @@
 		)
 		(uuid "f9cb88b8-1cde-4b42-95a9-355bb7fd5ab2")
 	)
-	(text "CS FALLBACK - BOARD SELECT OVERRIDE\n\nBoard_Active (active low) gates, on this hat:\n  - the 4 CS lines (OR gates U9-U12)\n  - the SCLK/CS drivers U1/U2 (via R32/R34)\n  - the MISO receiver U3 (via R36)\n\nDefault: fit R4 (XOR decode of stack code + GPIO23/24).\nFallback: remove R4, fit exactly ONE of R5-R8\n(GPIO27 / GPIO22 / GPIO25 / GPIO26, a unique GPIO per hat).\n\nNEVER fit R4 with any of R5-R8, or two of R5-R8\ntogether (outputs would fight).\n\nBoot: R9 holds the hat deselected only in fallback mode.\nWith R4 fitted, GPIO23/24 default to pull-down, so the hat\nat address 00 (bottom of the stack) is active from power-up\nand U3 drives all four MISO pins, including GPIO1 (ID_SC).\n\nMax 4 hats: D_Bottom is not decoded, so a 5th hat\nwould alias hat 4."
+	(text "CS FALLBACK - BOARD SELECT OVERRIDE\n\nBoard_Active (active low) gates, on this hat:\n  - the 4 CS lines (OR gates U9-U12)\n  - the SCLK/CS drivers U1/U2 (via R32/R34)\n  - the MISO receiver U3 (via R36)\n\nDefault: fit R4 (XOR decode of stack code + GPIO23/24).\nFallback: remove R4, fit exactly ONE of R5-R8\n(GPIO27 / GPIO22 / GPIO25 / GPIO26, a unique GPIO per hat).\n\nNEVER fit R4 with any of R5-R8, or two of R5-R8\ntogether (outputs would fight).\n\nBoot: R9 holds the hat deselected only in fallback mode.\nWith R4 fitted, GPIO23/24 default to pull-down, so the hat\nat address 00 (bottom of the stack) is active from power-up\nand U3 drives all four MISO pins, GPIO9 / 19 / 5 / 13.\n\nMax 4 hats: D_Bottom is not decoded, so a 5th hat\nwould alias hat 4."
 		(exclude_from_sim no)
 		(at 432.308 344.932 0)
 		(effects
@@ -7901,12 +7901,6 @@
 		(uuid "798f4f0e-fc4a-43b8-af1d-51839e9c57bd")
 	)
 	(junction
-		(at 85.09 327.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a352cff-8466-43c9-99ed-611e0cd9a74c")
-	)
-	(junction
 		(at 278.13 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8019,12 +8013,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6eaf73d-fb72-42da-9816-b42e4fe8f3a4")
-	)
-	(junction
-		(at 455.93 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf94bd01-a2d0-4031-8c59-d1f71e063749")
 	)
 	(junction
 		(at 160.02 163.83)
@@ -8169,6 +8157,10 @@
 	(no_connect
 		(at -163.83 375.92)
 		(uuid "bcebb543-037a-42a6-b73b-1727ebf81864")
+	)
+	(no_connect
+		(at 102.87 347.98)
+		(uuid "bd3446dc-ff77-488c-a714-2c957aeb1771")
 	)
 	(no_connect
 		(at -168.91 375.92)
@@ -10412,7 +10404,7 @@
 	)
 	(wire
 		(pts
-			(xy 455.93 133.35) (xy 457.2 133.35)
+			(xy 453.39 133.35) (xy 457.2 133.35)
 		)
 		(stroke
 			(width 0)
@@ -10689,16 +10681,6 @@
 			(type default)
 		)
 		(uuid "a90adb7b-69e9-4597-8d1c-c58a7764f83b")
-	)
-	(wire
-		(pts
-			(xy 85.09 347.98) (xy 102.87 347.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa4a66bb-3560-407d-8aa3-ea1fd78338ae")
 	)
 	(wire
 		(pts
@@ -11089,16 +11071,6 @@
 			(type default)
 		)
 		(uuid "ce836818-49f1-439f-93af-8979ec8191d9")
-	)
-	(wire
-		(pts
-			(xy 85.09 327.66) (xy 85.09 347.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cea89bf9-5ee2-4fd1-aa15-90ce6f7ec3d7")
 	)
 	(wire
 		(pts
@@ -11809,16 +11781,6 @@
 			(type default)
 		)
 		(uuid "fc2abd59-3279-43b5-8c6e-304c94989373")
-	)
-	(wire
-		(pts
-			(xy 453.39 133.35) (xy 455.93 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc8ca15e-d30d-48c7-b8e1-ee0f0127f8f5")
 	)
 	(wire
 		(pts
@@ -30449,157 +30411,6 @@
 			(project "RPI_Hat_Mating_Board_v2"
 				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
 					(reference "R41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Maven Robotics:root_0_CMP-001-0001-4_Maven Robotics")
-		(at 455.93 133.35 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a93b9d9f-732e-4bdc-9e6d-d4c7e6073477")
-		(property "Reference" "TP14"
-			(at 454.152 134.874 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "TPAD6R"
-			(at 463.55 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "Piezo_Footprints:Keystone 5001 TP"
-			(at 455.93 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 455.93 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.6mm round"
-			(at 455.93 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CASE/PACKAGE" ""
-			(at 454.787 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "ROHS COMPLIANT" ""
-			(at 454.787 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" ""
-			(at 454.787 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" ""
-			(at 454.787 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MOUNTING TECHNOLOGY" ""
-			(at 454.787 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "PINS" "1"
-			(at 454.787 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(pin "1"
-			(uuid "b216b9e7-99ba-4d7d-a8d1-16ababbf66bb")
-		)
-		(instances
-			(project "RPI_Hat_Mating_Board_v2"
-				(path "/fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
-					(reference "TP14")
 					(unit 1)
 				)
 			)

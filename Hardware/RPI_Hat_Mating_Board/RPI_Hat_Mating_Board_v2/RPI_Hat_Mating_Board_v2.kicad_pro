@@ -76,7 +76,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|185918500|77525000|5b3a8a93-1ea3-4006-a7d2-8e62d8574097|00000000-0000-0000-0000-000000000000",
+          "Made copper in footprint bigger for stability"
+        ],
+        [
+          "lib_footprint_mismatch|186253250|77625000|7f697cf6-b92a-41ef-90fe-06867d01bf46|00000000-0000-0000-0000-000000000000",
+          "Made copper in footprint bigger for strength"
+        ]
+      ],
       "meta": {
         "version": 2
       },
