@@ -1,0 +1,8 @@
+Comment	Designator	Footprint	JLCPCB Part #	Quantity	Manufacturer	MPN	Resistance	Capacitance	Tolerance	Voltage	Power	Dielectric	Hold Current	Trip Current	Description
+STACKING HEADER RASPBERRY PI	J1	2x20 P2.54mm TH		1	Adafruit Industries	1979									Stacking header 2x20 2.54mm for Raspberry Pi
+Conn_RJ45_Shielded_8p8c_RA_A-2004-2-4-LPS-N-R	"J2,J3,J4,J5"	RJ45 TH shielded	C3197572	4	Assmann WSW Components	A-2004-2-4-LPS-N-R									"Connector, RJ45, shielded, 8p8c, right angle, no magnetics, Assmann A-2004-2-4-LPS-N-R"
+Conn_01x04	J6	2x2 P2.54mm SMD		1	Samtec	RSM-102-02-L-D									SamTech Female Connector
+Conn_01x04	J7	2x2 P2.54mm SMD		1	Samtec	FTR-102-57-L-D									Samtec 2x2 SMD pin header
+STAND_OFF_M2.5_16mm_NS_SMT	"MP1,MP2,MP3,MP4"	M2.5 x 16mm hex		4	Würth Elektronik	971160151									"Hex standoff, steel, M2.5x0.45, 16mm body, 6mm stud, male/female"
+CL-SB-12B-02T	SW2	SMD 8.5x3.5mm	C2921648	1	Nidec Components	CL-SB-12B-02T									Slide switch SPDT SMD
+TPAD6R	"TP1,TP2,TP3,TP4,TP5,TP6,TP7,TP8,TP9,TP10,TP11,TP12,TP13,TP15,TP16,TP17,TP18,TP19,TP20,TP21,TP22,TP23"	TH test point	C238122	22	Keystone Electronics	5001									"Test point, through-hole, black"

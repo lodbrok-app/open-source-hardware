@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 2.75,
-          "height": 5.75,
-          "width": 5.75
+          "drill": 0.0,
+          "height": 3.125,
+          "width": 1.0
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -84,6 +84,226 @@
         [
           "lib_footprint_mismatch|186253250|77625000|7f697cf6-b92a-41ef-90fe-06867d01bf46|00000000-0000-0000-0000-000000000000",
           "Made copper in footprint bigger for strength"
+        ],
+        [
+          "lib_footprint_mismatch|230149995|66750000|a06be55a-7d58-40c7-8745-ab3925c43dc5|00000000-0000-0000-0000-000000000000",
+          "Moved Silkscreen indicator dot slightly to the left to avoid a 0402 pad"
+        ],
+        [
+          "missing_courtyard|176650000|98550000|14a1abfd-20a5-4c49-8b5d-85000ef7cd75|00000000-0000-0000-0000-000000000000",
+          "Fiduciary marker, doesnt need a courtyard"
+        ],
+        [
+          "missing_courtyard|177600000|57950000|826d7ab8-e2e9-4b45-935b-2df5cd5a03f1|00000000-0000-0000-0000-000000000000",
+          "Fiduciary marker, doesnt need a courtyard"
+        ],
+        [
+          "missing_courtyard|179600000|98400000|e219afb4-1ae4-4b51-ac5c-226a78cd0825|00000000-0000-0000-0000-000000000000",
+          "Fiduciary marker, doesnt need a courtyard"
+        ],
+        [
+          "missing_courtyard|236900000|62400000|67fd8afe-f674-4760-8163-6c45cedb7de1|00000000-0000-0000-0000-000000000000",
+          "Fiduciary marker, doesnt need a courtyard"
+        ],
+        [
+          "missing_courtyard|238200000|59200000|2283bf41-0704-4d77-81c6-03a5b50a4a39|00000000-0000-0000-0000-000000000000",
+          "Fiduciary marker, doesnt need a courtyard"
+        ],
+        [
+          "missing_courtyard|238250000|98350000|a5fa4ba0-c978-4383-8ebe-06b422a9d1c8|00000000-0000-0000-0000-000000000000",
+          "Fiduciary marker, doesnt need a courtyard"
+        ],
+        [
+          "padstack|184075000|100900000|1c2a29a7-e330-47e0-b222-c8e444d4e248|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|186110000|97850000|25ef7aed-1d7d-4b23-9dec-b7fc512ae6a3|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|187380000|91500000|31306c68-4197-4338-b2ef-0dde5faf444b|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|188650000|88960000|db2869f5-51e6-4004-8dfb-4733a7dba002|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|189920000|91500000|bb1b6feb-41f8-46e6-92a2-5d7b2e381e54|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|191190000|88960000|3a50fbcc-44dd-42ab-8648-5c9033ef8fef|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|192460000|91500000|61c45f43-5a63-4a59-bee0-14ef6d5367b4|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|193730000|88960000|af5f1049-05ed-488c-9f03-883f4c8c2f3d|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|195000000|91500000|138d44d8-88bf-41d2-b9fe-fa07d8d65ea0|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|196270000|88960000|a1130b2c-8827-4e9f-9493-b935099f7a75|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|197540000|97850000|1ed7deb8-7d1c-4296-abfb-21cdf4750f49|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|199575000|100900000|be64d1d1-e844-46cc-b55d-f24100e1c9ec|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|203075000|100900000|2338ebb8-8085-4d09-9dbe-656328319f5c|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|205110000|97850000|e59b64c6-365f-40a3-b991-07ced0577048|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|206380000|91500000|a9cc47ad-1feb-4026-b2ae-e131bc0313d6|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|207650000|88960000|f4392721-7607-47af-a8e8-a5fc95791f1a|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|208920000|91500000|13b3a928-59a7-4d99-af4a-b33662366dd1|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|210190000|88960000|061a295e-6cb3-4717-ad56-4a61642fdb33|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|211460000|91500000|a8c04fff-c74c-4882-84de-518e99002e34|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|212730000|88960000|2f3b795b-2a08-4cc4-859a-09f9686bd79a|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|214000000|91500000|bb27ff08-c5ff-4e9f-94dd-bb27a3e04439|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|215270000|88960000|db5c05ba-c805-4aa3-b933-edd3ac2cbaa7|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|216540000|97850000|397658ad-15f4-4fb1-8f71-34224579ad88|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|218575000|100900000|e992a1e6-0041-43cd-b598-0d36751eece6|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|222500000|83230000|2ed2687f-10ad-4f51-926e-b42ef0a82a15|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|222500000|85770000|a5cd0186-730a-44d1-8bbc-27cb92722925|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|222500000|88310000|4e063c7b-9386-483c-8ed2-9b85ca68080a|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|222500000|90850000|a945007a-e610-4de7-bc6a-07c08b831321|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|222610000|62305000|bd73122c-c360-4908-941f-2d65ea7b95db|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|222610000|64845000|e315daa5-1290-4477-92f0-ef33f8f5243b|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|222610000|67385000|6355e0d1-c14d-43ff-9afc-83ac42f776fd|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|222610000|69925000|14e53008-34f4-4654-9adc-74e27d84c2e2|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|225040000|84500000|ee71f80d-b13c-4b1e-8d03-0250676d16fb|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|225040000|87040000|7ff85303-21df-41cb-b09b-c310547f4ef5|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|225040000|89580000|bffa7d60-d4e6-44a1-8bf5-52552262a936|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|225040000|92120000|d194694b-4639-4685-a90c-09ef907de2b8|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|225150000|63575000|8482cee2-f7fa-417d-8c3c-1b3c71afd4d9|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|225150000|66115000|8f71832b-cd20-4167-8505-011c03e856d1|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|225150000|68655000|51f13b1c-bca0-4673-862f-276585ce9d4c|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|225150000|71195000|7139d1c4-13f5-4046-afaf-4720e4eedeba|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|231390000|81960000|8b7e5d35-a138-4dab-8c1f-43ba4bbf791d|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|231390000|93390000|c80d3827-72ee-4651-a16d-cd3302988721|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|231500000|61035000|c54af07a-7ff0-4dd4-92cd-6700994ad475|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|231500000|72465000|ab7b3b55-3f98-4ff3-8766-91c0aa4e82c7|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|234440000|79925000|0cb83ce2-d01d-4687-94fd-23fd974ddc7e|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|234440000|95425000|265261d9-9dd6-4e33-939f-0c64ec0f4178|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|234550000|59000000|5847e566-2f93-4b0c-a3de-0fac9d93bec8|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
+        ],
+        [
+          "padstack|234550000|74500000|adc5eb35-28bf-492f-881e-c69d90a8ec78|00000000-0000-0000-0000-000000000000",
+          "Hand soldered component, no paste mask needed"
         ]
       ],
       "meta": {
@@ -103,10 +323,10 @@
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
         "footprint": "error",
-        "footprint_filters_mismatch": "ignore",
+        "footprint_filters_mismatch": "warning",
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
-        "footprint_type_mismatch": "ignore",
+        "footprint_type_mismatch": "warning",
         "hole_clearance": "error",
         "hole_to_hole": "warning",
         "holes_co_located": "warning",
@@ -120,7 +340,7 @@
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "ignore",
+        "missing_courtyard": "warning",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
@@ -142,12 +362,12 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
-        "tuning_profile_track_geometries": "ignore",
+        "tuning_profile_track_geometries": "warning",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
@@ -171,7 +391,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -265,7 +485,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -877,7 +1097,7 @@
         "uuid": "fd79af7a-c1e1-4c52-9177-1c00ba64fdc5"
       }
     ],
-    "used_designators": "",
+    "used_designators": "FD1-6",
     "variants": []
   },
   "sheets": [
